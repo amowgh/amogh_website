@@ -3,19 +3,18 @@ title: "Optimization of Investment Casting for Art Objects Using 3D-Printed Patt
 summary: "Final year project: a hybrid investment casting route combining FDM patterning, LSR mold replication, and flux-treated recycled aluminium."
 date: 2025-07-01
 category: ["Manufacturing", "Materials", "3D Printing"]
-status: "In Progress"
+status: "Completed"
 tools: ["FDM 3D Printing", "LSR Mold Replication", "Investment Casting", "Vacuum-Assisted Pouring"]
 technologies: ["Recycled aluminium (flux-treated)", "SEM", "Optical microscopy", "Hardness testing"]
 featured: false
-lessonsLearned: "Burnout and casting parameters need to be re-tuned for each pattern-making route — an FDM pattern and an LSR-replicated pattern don't burn out or shrink the same way, even in the same alloy."
-futureImprovements: "Quantify defect rates and dimensional accuracy across the FDM-pattern vs. LSR-replicated-pattern routes directly, rather than evaluating each qualitatively."
+lessonsLearned: "Burnout and casting parameters need to be re-tuned for each pattern-making route. An FDM pattern and an LSR-replicated pattern don't burn out or shrink the same way, even in the same alloy."
 ---
 
-My final year project (under Dr. S.R. Reddy, Department of Metallurgical & Materials Engineering, VNIT Nagpur), running July 2025 – May 2026.
+My final year project (under Dr. S.R. Reddy, Department of Metallurgical & Materials Engineering, VNIT Nagpur), which ran from July 2025 to May 2026.
 
 ## The problem
 
-Investment casting of intricate art objects usually depends on hand-tooled or injection-molded wax patterns — expensive and slow for one-off or low-volume geometries. This project develops a **hybrid pattern-making route** that combines FDM 3D printing, liquid silicone rubber (LSR) mold replication, and conventional wax casting, so intricate geometries can be produced without a full tooling investment.
+Investment casting of intricate art objects usually depends on hand-tooled or injection-molded wax patterns, which are expensive and slow for one-off or low-volume geometries. This project develops a **hybrid pattern-making route** that combines FDM 3D printing, liquid silicone rubber (LSR) mold replication, and conventional wax casting, so intricate geometries can be produced without a full tooling investment.
 
 ## Approach
 

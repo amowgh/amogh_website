@@ -4,25 +4,25 @@
     {
       "degree": "M.Tech, Computational Materials Engineering",
       "institution": "Indian Institute of Technology (IIT) Bombay",
-      "years": "2026 – 2028",
-      "details": "[Add coursework / thesis focus here once decided]"
+      "years": "2026 to 2028",
+      "details": ""
     },
     {
       "degree": "B.Tech, Metallurgical & Materials Engineering",
       "institution": "Visvesvaraya National Institute of Technology (VNIT), Nagpur",
-      "years": "2022 – 2026",
+      "years": "2022 to 2026",
       "details": "CGPA: 7.22. Key courses: Mechanical Behaviour of Materials, Physical Metallurgy, Materials Characterization, Semiconductors, Failure Analysis, Process Optimization."
     },
     {
       "degree": "Junior College (12th Boards)",
       "institution": "Major Hemant Jakate Vidyaniketan, Nagpur",
-      "years": "2019 – 2021",
+      "years": "2019 to 2021",
       "details": "98.17%."
     },
     {
       "degree": "Primary, Middle & High School (10th Boards)",
       "institution": "Somalwar High School and Junior College, Nikalas Branch, Nagpur",
-      "years": "2009 – 2019",
+      "years": "2009 to 2019",
       "details": "95.4%. Recognized as \"Star of Nikalas\" on passing out."
     }
   ],
@@ -30,7 +30,7 @@
     {
       "role": "Research Intern (Full-time)",
       "organization": "Indian Institute of Technology (IIT), Roorkee",
-      "years": "May 2024 – June 2024",
+      "years": "May 2024 to June 2024",
       "bullets": [
         "Developed a controlled process for synthesizing uniform polyurethane microspheres through polymerization techniques.",
         "Integrated synthesized polyurethane microspheres into an epoxy resin matrix to enhance its mechanical properties.",
@@ -53,19 +53,18 @@
     }
   ],
   "leadership": [
-    "Content Writer, Department Newsletter \"Vaarta\" (Sept 2023 – May 2026) — distilled current research papers, patents, and department highlights into engaging content.",
-    "Head of Events, Octaves Music Club (May 2024 – May 2025) — organized musical events bridging academics and musical activity across the institute.",
-    "2nd Year Representative, Octaves Music Club (May 2023 – May 2024) — coordinated student involvement in music activities alongside academics.",
-    "Cultural Secretary, Department 2nd Year Council (Aug 2023 – May 2024) — organized department gathering \"AAVEG 2023\"; coordinated cultural competitions at \"ADVAITAM 2024\"."
+    "Content Writer, Department Newsletter \"Vaarta\" (Sept 2023 to May 2026). Distilled current research papers, patents, and department highlights into engaging content.",
+    "Head of Events, Octaves Music Club (May 2024 to May 2025). Organized musical events bridging academics and musical activity across the institute.",
+    "2nd Year Representative, Octaves Music Club (May 2023 to May 2024). Coordinated student involvement in music activities alongside academics.",
+    "Cultural Secretary, Department 2nd Year Council (Aug 2023 to May 2024). Organized department gathering \"AAVEG 2023\"; coordinated cultural competitions at \"ADVAITAM 2024\"."
   ],
   "achievements": [
-    "GATE 2026 — All India Rank (AIR) 281, Metallurgical Engineering.",
-    "Class Topper — Process Optimization; Failure Analysis, VNIT Nagpur.",
+    "GATE 2026: All India Rank (AIR) 281, Metallurgical Engineering.",
+    "Class Topper in Process Optimization and Failure Analysis, VNIT Nagpur.",
     "Runner-Up, Big Fight Debate Competition, Aarohi Cultural Fest, VNIT (November 2024).",
     "3rd Prize, Street Play Competition, Institute Gathering (March 2024).",
-    "Special Mention, E-Cell VNIT's BIZMUN — Business MUN (February 2024).",
-    "JLPT (Japanese Language Proficiency Test) — Cleared N5, N4, and N3, each in first attempt."
+    "Special Mention, E-Cell VNIT's BIZMUN, a Business MUN (February 2024).",
+    "JLPT (Japanese Language Proficiency Test): cleared N5, N4, and N3, each in first attempt."
   ],
-  "certifications": [],
-  "resumePdf": "/resume.pdf"
+  "certifications": []
 }

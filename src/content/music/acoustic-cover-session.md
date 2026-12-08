@@ -1,9 +1,10 @@
 ---
-title: "Acoustic Cover Session — [Song Title]"
+title: "Acoustic Cover Session: [Song Title]"
 type: "Video"
 date: 2025-10-01
 platform: "YouTube"
 duration: "3:40"
+draft: true
 description: "An acoustic cover focused on tone and phrasing over technical difficulty. Recorded and mixed at home."
 featured: true
 ---

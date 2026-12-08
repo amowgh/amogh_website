@@ -15,10 +15,7 @@ const allCategories = [...new Set(projects.flatMap((p) => p.data.category))].sor
   <section class="wrap">
     <div class="eyebrow">Projects</div>
     <h1>Things I've built and studied</h1>
-    <p class="prose">
-      Filter by category, or read through everything. New projects get added as Markdown files —
-      nothing here needs a redesign to grow.
-    </p>
+    <p class="prose">Filter by category, or read through everything.</p>
 
     <div class="filters" role="group" aria-label="Filter projects by category">
       <button class="filter-btn active" data-filter="all">All</button>
@@ -37,6 +34,7 @@ const allCategories = [...new Set(projects.flatMap((p) => p.data.category))].sor
             date={p.data.date}
             category={p.data.category}
             status={p.data.status}
+            cover={p.data.cover}
           />
         </div>
       ))}

@@ -13,8 +13,9 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { title, summary, date, category, status, tools, technologies, github, paper, presentation, download, lessonsLearned, futureImprovements } = entry.data;
+const { title, summary, date, category, status, cover, tools, technologies, github, paper, presentation, download, lessonsLearned } = entry.data;
 const statusClass = status.toLowerCase().replace(' ', '-');
+const coverSrc = cover ? `${import.meta.env.BASE_URL}${cover.replace(/^\//, '')}` : undefined;
 ---
 
 <BaseLayout title={title} description={summary}>
@@ -27,6 +28,8 @@ const statusClass = status.toLowerCase().replace(' ', '-');
     <div class="tags">
       {category.map((c) => <span class="tag">{c}</span>)}
     </div>
+
+    {coverSrc && <img src={coverSrc} alt={title} class="cover" />}
 
     <div class="content-body">
       <Content />
@@ -65,18 +68,13 @@ const statusClass = status.toLowerCase().replace(' ', '-');
         <p>{lessonsLearned}</p>
       </>
     )}
-    {futureImprovements && (
-      <>
-        <h2>Future improvements</h2>
-        <p>{futureImprovements}</p>
-      </>
-    )}
   </article>
 </BaseLayout>
 
 <style>
   .back-link { display: inline-block; margin-bottom: var(--space-2); }
   .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: var(--space-2) 0; }
+  .cover { display: block; width: 100%; max-height: 420px; object-fit: cover; border: 1px solid var(--line); border-radius: var(--radius); margin-top: var(--space-3); }
   .content-body { margin-block: var(--space-4); }
   .meta-card { margin-block: var(--space-4); }
   .links-row { display: flex; flex-wrap: wrap; gap: 0.7rem; }

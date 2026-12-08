@@ -6,38 +6,38 @@
     "category": "Education"
   },
   {
-    "year": "Sep–Nov 2023",
+    "year": "Sep to Nov 2023",
     "title": "Bench-Scale Beneficiation of Mn Ore",
     "description": "Beneficiated manganese ore using hydrocyclone separation, roll crushing, and planetary ball milling to optimize ore quality and yield (under Dr. Ravindra Taiwade, VNIT Nagpur).",
     "category": "Project"
   },
   {
-    "year": "May–Jun 2024",
+    "year": "May to Jun 2024",
     "title": "Research Internship, IIT Roorkee",
     "description": "Synthesized polyurethane microspheres, integrated them into an epoxy resin matrix, and fabricated syntactic foam.",
     "category": "Experience"
   },
   {
-    "year": "Jul 2024–Apr 2025",
+    "year": "Jul 2024 to Apr 2025",
     "title": "Aluminium Foam Fabrication & Characterization",
     "description": "Synthesized aluminium foam from recycled cans using eggshell powder as a foaming agent; optimized foaming-agent volume fraction and characterized microstructure via SEM (under Prof. Atul Ballal, VNIT Nagpur).",
     "category": "Project"
   },
   {
-    "year": "May–Jul 2025",
+    "year": "May to Jul 2025",
     "title": "Fracture & Tensile Properties of 3D-Printed PLA",
     "description": "Studied the effect of layer thickness and infill pattern on the mechanical properties of FDM-printed PLA, using tensile and three-point bend testing, Digital Image Correlation, and SEM fractography (under Dr. S.R. Reddy, VNIT Nagpur).",
     "category": "Research"
   },
   {
-    "year": "Jul 2025–May 2026",
+    "year": "Jul 2025 to May 2026",
     "title": "Final Year Project: Investment Casting Optimization",
     "description": "Hybrid investment casting route for art objects combining FDM-based patterning, LSR mold replication, and wax casting, using flux-treated recycled aluminium with vacuum-assisted pouring (under Dr. S.R. Reddy, VNIT Nagpur).",
     "category": "Project"
   },
   {
     "year": "2026",
-    "title": "GATE 2026 — All India Rank 281 (Metallurgical Engineering)",
+    "title": "GATE 2026: All India Rank 281 (Metallurgical Engineering)",
     "description": "Also recognized as Class Topper in Process Optimization and Failure Analysis.",
     "category": "Achievement"
   },
@@ -49,14 +49,14 @@
   },
   {
     "year": "2026",
-    "title": "Graduated — B.Tech, Metallurgical & Materials Engineering, VNIT Nagpur",
+    "title": "Graduated: B.Tech, Metallurgical & Materials Engineering, VNIT Nagpur",
     "description": "Completed the degree with a focus on physical metallurgy and materials characterization.",
     "category": "Education"
   },
   {
     "year": "2026",
     "title": "Began M.Tech, Computational Materials Engineering, IIT Bombay",
-    "description": "Extending an experimental background — mechanical testing, SEM fractography, additive manufacturing — into ICME-style modeling: CALPHAD-informed alloy design, phase-field simulation, and machine-learned interatomic potentials.",
+    "description": "Most of my background is experimental: mechanical testing, SEM fractography and additive manufacturing. I'm just beginning to learn the computational side.",
     "category": "Education"
   }
 ]

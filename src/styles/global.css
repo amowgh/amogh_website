@@ -1,15 +1,15 @@
 /* =============================================================================
    DESIGN SYSTEM
-   Palette concept: "patina" — the blue-green oxide layer that forms on copper
+   Palette concept: "patina", the blue-green oxide layer that forms on copper
    and bronze over time. It's a real metallurgical phenomenon (not a decorative
    choice) and it reads equally well as a warm, aged tone in a guitar-amp sense.
    Paired with a raw "brass" secondary accent used sparingly for status/detail.
 
    Type system, three roles:
-     --font-display : Fraunces   — the human/creative voice (headings, hero)
-     --font-body    : IBM Plex Sans — the connective, readable voice (body copy)
-     --font-mono    : IBM Plex Mono — the "data" voice (dates, tags, metadata,
-                       DOIs, tech stacks) — visually separating fact from prose
+     --font-display : Fraunces, the human/creative voice (headings, hero)
+     --font-body    : IBM Plex Sans, the connective, readable voice (body copy)
+     --font-mono    : IBM Plex Mono, the "data" voice (dates, tags, metadata,
+                       DOIs, tech stacks), visually separating fact from prose
    ========================================================================== */
 
 :root {
@@ -120,7 +120,7 @@ h4 { font-size: 1.05rem; }
 
 p { margin: 0 0 var(--space-2); color: var(--ink-soft); }
 
-/* the "data voice" utility — dates, tags, labels, categories, code-like facts */
+/* the "data voice" utility: dates, tags, labels, categories, code-like facts */
 .mono, .eyebrow, time, .tag, .meta {
   font-family: var(--font-mono);
 }

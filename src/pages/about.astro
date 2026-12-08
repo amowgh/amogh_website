@@ -6,6 +6,7 @@ import SkillBars from '../components/SkillBars.astro';
 import site from '../data/site.json';
 import timelineData from '../data/timeline.json';
 import skillsData from '../data/skills.json';
+import resume from '../data/resume.json';
 ---
 
 <BaseLayout title="About" description="Education, interests, music journey, skills, and philosophy.">
@@ -21,18 +22,20 @@ import skillsData from '../data/skills.json';
     <div class="grid grid-2">
       <div class="reveal">
         <h2>Education</h2>
-        <div class="card">
-          <div class="eyebrow">B.Tech, Metallurgical &amp; Materials Engineering</div>
-          <p style="margin:0;">Visvesvaraya National Institute of Technology (VNIT), Nagpur</p>
-          <p class="mono muted" style="margin-top:0.3rem;">[2022-2026]</p>
-        </div>
+        {resume.education.slice(0, 2).map((ed) => (
+          <div class="card" style="margin-bottom:var(--space-2);">
+            <div class="eyebrow">{ed.degree}</div>
+            <p style="margin:0;">{ed.institution}</p>
+            <p class="mono muted" style="margin-top:0.3rem;">{ed.years}</p>
+          </div>
+        ))}
       </div>
       <div class="reveal">
         <h2>Engineering interests</h2>
         <p>
           Physical metallurgy, failure analysis, materials characterization (SEM, fractography), additive
           manufacturing, investment casting, and alloy development. I'm most drawn to problems where a
-          microstructure has to explain a macro-scale outcome — a fracture surface, a stress-strain curve
+          microstructure has to explain a macro-scale outcome: a fracture surface, a stress-strain curve
           that doesn't behave the way theory predicts, a casting defect traced back to a processing step.
         </p>
       </div>
@@ -53,7 +56,7 @@ import skillsData from '../data/skills.json';
       <div class="reveal">
         <h2>Music journey</h2>
         <p>
-          I play acoustic and electric guitar — recording covers, chasing tone, and collaborating with
+          I play acoustic and electric guitar: recording covers, chasing tone, and collaborating with
           singers rather than practicing to shred. Tasteful playing over technical density, always.
         </p>
       </div>
@@ -79,6 +82,7 @@ import skillsData from '../data/skills.json';
 I trust the process, knowing that consistency and patience compound over time.
         </p>
       </div>
+    </div>
   </section>
 
   <div class="wrap"><GrainDivider /></div>

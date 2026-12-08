@@ -10,12 +10,6 @@ const categories = galleryData.map((g) => g.category);
   <section class="wrap">
     <div class="eyebrow">Gallery</div>
     <h1>A visual record</h1>
-    <p class="prose">
-      Add real photos at <span class="mono">public/images/gallery/</span> and set the
-      <span class="mono">src</span> field in <span class="mono">src/data/gallery.json</span> — placeholders
-      show automatically until then.
-    </p>
-
     <div class="filters" role="group" aria-label="Filter gallery by category">
       <button class="filter-btn active" data-filter="all">All</button>
       {categories.map((c) => <button class="filter-btn" data-filter={c}>{c}</button>)}

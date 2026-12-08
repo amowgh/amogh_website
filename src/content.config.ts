@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 // ---------------------------------------------------------------------------
-// PROJECTS — one Markdown file per project in src/content/projects/
+// PROJECTS: one Markdown file per project in src/content/projects/
 // ---------------------------------------------------------------------------
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
@@ -30,13 +30,12 @@ const projects = defineCollection({
     presentation: z.string().url().optional(),
     download: z.string().url().optional(),
     lessonsLearned: z.string().optional(),
-    futureImprovements: z.string().optional(),
     featured: z.boolean().default(false),
   }),
 });
 
 // ---------------------------------------------------------------------------
-// RESEARCH — publications, presentations, posters, reports
+// RESEARCH: publications, presentations, posters, reports
 // ---------------------------------------------------------------------------
 const research = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/research' }),
@@ -56,7 +55,7 @@ const research = defineCollection({
 });
 
 // ---------------------------------------------------------------------------
-// MUSIC — videos, performances, collaborations
+// MUSIC: videos, performances, collaborations
 // ---------------------------------------------------------------------------
 const music = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/music' }),
@@ -68,12 +67,14 @@ const music = defineCollection({
     platform: z.string().optional(), // "YouTube", "Instagram", "Live", etc.
     duration: z.string().optional(), // "3:42"
     description: z.string().optional(),
+    link: z.string().url().optional(), // full URL, used when there is no YouTube embed (e.g. an Instagram reel)
     featured: z.boolean().default(false),
+    draft: z.boolean().default(false), // true hides the entry until it has real content
   }),
 });
 
 // ---------------------------------------------------------------------------
-// BLOG — notes and articles
+// BLOG: notes and articles
 // ---------------------------------------------------------------------------
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),

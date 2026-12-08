@@ -17,7 +17,7 @@ const featuredProject =
   projects.find((p) => p.data.featured) ??
   projects.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())[0];
 
-const music = await getCollection('music');
+const music = await getCollection('music', ({ data }) => !data.draft);
 const latestMusic =
   music.find((m) => m.data.featured) ??
   music.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())[0];
@@ -70,6 +70,7 @@ const recentTimeline = timelineData.slice(-4).reverse();
             date={featuredProject.data.date}
             category={featuredProject.data.category}
             status={featuredProject.data.status}
+            cover={featuredProject.data.cover}
           />
         </div>
       )}
@@ -84,6 +85,7 @@ const recentTimeline = timelineData.slice(-4).reverse();
             platform={latestMusic.data.platform}
             duration={latestMusic.data.duration}
             description={latestMusic.data.description}
+            link={latestMusic.data.link}
           />
         </div>
       )}

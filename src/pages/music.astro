@@ -4,12 +4,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GrainDivider from '../components/GrainDivider.astro';
 import MusicCard from '../components/MusicCard.astro';
 
-const entries = (await getCollection('music')).sort(
+const entries = (await getCollection('music', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
 );
 ---
 
-<BaseLayout title="Music" description="Guitar covers, tone experiments, and covers.">
+<BaseLayout title="Music" description="Guitar covers, tone experiments, and collaborations.">
   <section class="wrap">
     <div class="eyebrow">Music</div>
     <h1>Guitar, tone, and collaboration</h1>
@@ -42,33 +42,29 @@ Blues has been another major influence on my playing, with legends like Stevie R
     </div>
   </section>
 
-  <div class="wrap"><GrainDivider /></div>
+  {entries.length > 0 && (
+    <>
+      <div class="wrap"><GrainDivider /></div>
 
-  <section class="wrap">
-    <h2>Videos, performances &amp; collaborations</h2>
-    <p class="prose">
-      Add a new Markdown file to <span class="mono">src/content/music/</span> with a
-      <span class="mono">youtubeId</span> and it appears here automatically — no page edits required.
-    </p>
-    <div class="grid grid-auto">
-      {entries.map((e) => (
-        <div class="reveal">
-          <MusicCard
-            title={e.data.title}
-            type={e.data.type}
-            date={e.data.date}
-            youtubeId={e.data.youtubeId}
-            platform={e.data.platform}
-            duration={e.data.duration}
-            description={e.data.description}
-          />
+      <section class="wrap">
+        <h2>Videos, performances &amp; collaborations</h2>
+        <div class="grid grid-auto">
+          {entries.map((e) => (
+            <div class="reveal">
+              <MusicCard
+                title={e.data.title}
+                type={e.data.type}
+                date={e.data.date}
+                youtubeId={e.data.youtubeId}
+                platform={e.data.platform}
+                duration={e.data.duration}
+                description={e.data.description}
+                link={e.data.link}
+              />
+            </div>
+          ))}
         </div>
-      ))}
-    </div>
-  </section>
-
-  <section class="wrap">
-    <h2>Upcoming performances</h2>
-    <p class="muted">[I have no idea honestly]</p>
-  </section>
+      </section>
+    </>
+  )}
 </BaseLayout>

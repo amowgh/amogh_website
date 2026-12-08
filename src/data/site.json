@@ -7,10 +7,10 @@
   "contactLocation": "IIT Bombay",
   "email": "amoghmoholkar@gmail.com",
   "social": {
-    "github": "https://github.com/yourusername",
-    "linkedin": "https://linkedin.com/in/yourusername",
-    "youtube": "https://youtube.com/@yourusername",
-    "instagram": "https://instagram.com/yourusername"
+    "github": "",
+    "linkedin": "",
+    "youtube": "",
+    "instagram": ""
   },
   "intro": {
     "short": "I'm a Metallurgical and Materials Engineering graduate from VNIT Nagpur, currently pursuing an M.Tech in Computational Materials Engineering at IIT Bombay. Most of my work so far has been experimental, things like SEM, mechanical testing and failure analysis, and I'm just starting to explore the computational side of the same questions.",

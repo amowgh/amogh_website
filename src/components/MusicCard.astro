@@ -7,8 +7,9 @@ interface Props {
   platform?: string;
   duration?: string;
   description?: string;
+  link?: string; // full URL, shown as a button when there is no YouTube embed
 }
-const { title, type, date, youtubeId, platform, duration, description } = Astro.props;
+const { title, type, date, youtubeId, platform, duration, description, link } = Astro.props;
 ---
 
 <article class="card music-card">
@@ -31,6 +32,11 @@ const { title, type, date, youtubeId, platform, duration, description } = Astro.
   </div>
   <h3>{title}</h3>
   {description && <p>{description}</p>}
+  {link && !youtubeId && (
+    <div class="link-row">
+      <a class="btn btn-sm" href={link} target="_blank" rel="noopener noreferrer">Watch on {platform ?? 'the original post'}</a>
+    </div>
+  )}
 </article>
 
 <style>
@@ -40,4 +46,5 @@ const { title, type, date, youtubeId, platform, duration, description } = Astro.
   .meta { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; font-size: 0.78rem; padding: var(--space-3) var(--space-3) 0; }
   h3 { padding: 0 var(--space-3); margin-top: 0.4rem; }
   p { padding: 0 var(--space-3) var(--space-3); margin: 0; }
+  .link-row { padding: 0 var(--space-3) var(--space-3); }
 </style>
