@@ -58,5 +58,11 @@
     "title": "Began M.Tech, Computational Materials Engineering, IIT Bombay",
     "description": "Most of my background is experimental: mechanical testing, SEM fractography and additive manufacturing. I'm just beginning to learn the computational side.",
     "category": "Education"
+  },
+  {
+    "year": "Autumn 2026",
+    "title": "First M.Tech Projects, IIT Bombay",
+    "description": "Tested a published atomic model of nickel in LAMMPS, wrote a 2D casting solidification code in MATLAB, and reviewed the literature on perovskite photodetectors for my seminar.",
+    "category": "Project"
   }
 ]

@@ -5,7 +5,7 @@
       "degree": "M.Tech, Computational Materials Engineering",
       "institution": "Indian Institute of Technology (IIT) Bombay",
       "years": "2026 to 2028",
-      "details": ""
+      "details": "Department of Metallurgical Engineering and Materials Science (MEMS). Key courses: Molecular Simulations in Materials Engineering, Differential Equations for Modeling Transport Phenomena."
     },
     {
       "degree": "B.Tech, Metallurgical & Materials Engineering",
@@ -14,13 +14,13 @@
       "details": "CGPA: 7.22. Key courses: Mechanical Behaviour of Materials, Physical Metallurgy, Materials Characterization, Semiconductors, Failure Analysis, Process Optimization."
     },
     {
-      "degree": "Junior College (12th Boards)",
+      "degree": "Junior College, Class XII (State Board)",
       "institution": "Major Hemant Jakate Vidyaniketan, Nagpur",
       "years": "2019 to 2021",
       "details": "98.17%."
     },
     {
-      "degree": "Primary, Middle & High School (10th Boards)",
+      "degree": "Primary, Middle & High School, Class X (State Board)",
       "institution": "Somalwar High School and Junior College, Nikalas Branch, Nagpur",
       "years": "2009 to 2019",
       "details": "95.4%. Recognized as \"Star of Nikalas\" on passing out."
@@ -49,22 +49,27 @@
     },
     {
       "group": "Tools & Software",
-      "items": ["Python", "MATLAB (basic data analysis)", "CAD/CAM", "ParaView", "ImageJ", "MS Excel"]
+      "items": ["MATLAB", "Python", "LAMMPS", "ParaView", "ImageJ", "CAD/CAM", "MS Excel"]
+    },
+    {
+      "group": "Computational Methods (M.Tech coursework)",
+      "items": ["Molecular dynamics (LAMMPS)", "Finite difference methods", "Numerical linear algebra", "Curve fitting and regression"]
     }
   ],
   "leadership": [
-    "Content Writer, Department Newsletter \"Vaarta\" (Sept 2023 to May 2026). Distilled current research papers, patents, and department highlights into engaging content.",
-    "Head of Events, Octaves Music Club (May 2024 to May 2025). Organized musical events bridging academics and musical activity across the institute.",
-    "2nd Year Representative, Octaves Music Club (May 2023 to May 2024). Coordinated student involvement in music activities alongside academics.",
-    "Cultural Secretary, Department 2nd Year Council (Aug 2023 to May 2024). Organized department gathering \"AAVEG 2023\"; coordinated cultural competitions at \"ADVAITAM 2024\"."
+    "PG Coordinator, Music Genre, PG Cult, IIT Bombay (Aug 2026 to present). Helping organize music events for postgraduate students under PG Cult throughout the academic year.",
+    "Content Writer, Department Newsletter \"Vaarta\", VNIT (Sept 2023 to May 2026). Distilled current research papers, patents, and highlights of the Department of Metallurgical and Materials Engineering's activities into articles for the department newsletter.",
+    "Head of Events, Octaves Music Club, VNIT (May 2024 to May 2025). Organized musical events through the year that brought academics and music together for institute students.",
+    "2nd Year Representative, Octaves Music Club, VNIT (May 2023 to May 2024). Coordinated student involvement in music activities alongside academic commitments.",
+    "Cultural Secretary, Department 2nd Year Council, VNIT (Aug 2023 to May 2024). Organized the department gathering \"AAVEG 2023\" with teammates, and coordinated students for cultural competitions at the institute gathering \"ADVAITAM 2024\"."
   ],
   "achievements": [
     "GATE 2026: All India Rank (AIR) 281, Metallurgical Engineering.",
     "Class Topper in Process Optimization and Failure Analysis, VNIT Nagpur.",
     "Runner-Up, Big Fight Debate Competition, Aarohi Cultural Fest, VNIT (November 2024).",
-    "3rd Prize, Street Play Competition, Institute Gathering (March 2024).",
+    "3rd Prize, Street Play Competition, Institute Gathering, VNIT (March 2024).",
     "Special Mention, E-Cell VNIT's BIZMUN, a Business MUN (February 2024).",
-    "JLPT (Japanese Language Proficiency Test): cleared N5, N4, and N3, each in first attempt."
+    "JLPT (Japanese Language Proficiency Test): cleared N5, N4, and N3, each in the first attempt."
   ],
   "certifications": []
 }

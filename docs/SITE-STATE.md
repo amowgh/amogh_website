@@ -36,12 +36,16 @@ Nav, Footer, SocialIcons (hides any icon whose URL is an empty string), GrainDiv
 
 ## Content inventory
 Projects (src/content/projects):
+* mishin-eam-nickel-validation (M.Tech course project MM722, Autumn 2026, Completed)
+* solidification-enthalpy-finite-difference (M.Tech course project MM6103, Autumn 2026, Completed)
+* perovskite-photodetectors-review (M.Tech seminar, Autumn 2026, Completed)
 * petg-vs-petg-cf-fdm-study (featured, In Progress)
 * investment-casting-art-objects-recycled-aluminium (final year project, Completed)
 * fracture-tensile-3d-printed-pla
 * aluminium-foam-fabrication
 * mn-ore-beneficiation
 Deleted on purpose: investment-casting-wax-patterns, aluminium-scrap-recycling, phase-field-simulation-paraview.
+The three M.Tech entries, the IIT Bombay education details, the Computational Methods skill groups and the PG Coordinator role were added from his resume PDF on 9 December 2026. The Resume page lists the 6 newest projects. The perovskite entry leaves out "DFT" and "ab initio MD" from his resume wording, per the jargon rule in CLAUDE.md.
 
 Research: petg-petg-cf-doe-paper (In Preparation, authors "Amogh", no venue yet).
 Music: acoustic-cover-session, electric-tone-demo, singer-collaboration. All three are draft: true (hidden) until they have a real youtubeId or link and real titles. With no published entries, the Music page hides the videos section and Home hides the music card.
@@ -56,7 +60,7 @@ The PETG vs PETG-CF study is a separate, newer project from the PLA study. Keep 
 * Admission to IIT Bombay is not listed as an achievement.
 * Resume page keeps all content but has no Download PDF button.
 * Resume location "Mumbai and Nagpur, India". Contact page location "IIT Bombay".
-* No full surname and no phone number anywhere on the site. Known exception: the contact email address contains the surname. Kept on purpose (9 December 2026) because it is the only working contact method until the Formspree form is set up.
+* No full surname and no phone number anywhere on the site. Known exception: the contact email address contains the surname. Kept on purpose (9 December 2026) because it is the only working contact method until the Formspree form is set up. His LinkedIn profile URL also contains the surname, so it is left out on purpose (decided 9 December 2026); keep site.json social.linkedin empty.
 * No goals or future aspirations anywhere. Removed so far: the timeline goal entry, the About "Future goals" block, the Research "Future research ideas" block, futureImprovements on all projects, the Music "Upcoming performances" section, and "Target journals" wording on the PETG project and paper.
 * Placeholders stay hidden until real values exist, rather than showing fake text or links.
 * No setup instructions on public pages (text like "add a Markdown file to ..." belongs in docs, not on the site).

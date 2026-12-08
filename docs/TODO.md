@@ -13,7 +13,7 @@ Results, so the next audit can start from here:
 
 ## 2. Placeholders that need his input
 Hidden for now, so nothing fake shows on the site:
-* site.json social links are empty strings, so no icons show. Add real URLs to bring each icon back. GitHub is probably https://github.com/amowgh (the account that owns this repo).
+* site.json social links are empty strings, so no icons show. Add real URLs to bring each icon back. GitHub is probably https://github.com/amowgh (the account that owns this repo). LinkedIn stays empty on purpose: his profile URL contains the surname.
 * PETG project GitHub button removed (it pointed at a fake repo). Add `github: "..."` to its frontmatter when the repo is public.
 * Music: all three entries have `draft: true`. To publish one, add its youtubeId (or `link:` for the Instagram reel), replace "[Song Title]" or "[Singer's Name]", and delete the draft line.
 * Resume IIT Bombay details line is empty (hidden). Add coursework or thesis focus when ready.
@@ -34,9 +34,9 @@ No longer needed:
 * Decided 9 December 2026: remove all forward looking text, hide placeholders, keep the email, delete profile.jpeg, mark the investment casting project Completed, remove setup instructions from public pages, drop the phase field tag.
 
 ## 4. Ideas to add as he progresses (confirm before creating anything)
-* A project entry for the perovskite photodetector seminar.
-* A project entry for the solidification term project (2D enthalpy based finite difference model in MATLAB).
+* Done 9 December 2026: project entries for the perovskite seminar, the solidification term project and the Mishin EAM nickel project.
 * A project entry or blog note for the Blender ductile versus brittle fracture animation.
+* Skill bar levels for the new Computational Methods group and LAMMPS were set as conservative guesses (40 to 45, curve fitting 70). He should adjust them in skills.json.
 * Blog notes on things he is learning in the computational courses, written at a beginner level.
 * Update the PETG vs PETG-CF project and research entry as results come in.
 

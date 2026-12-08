@@ -55,7 +55,7 @@ const research = (await getCollection('research')).sort((a, b) => b.data.date.va
   <section class="wrap">
     <h2>Selected projects</h2>
     <div class="stack">
-      {projects.slice(0, 4).map((p) => (
+      {projects.slice(0, 6).map((p) => (
         <div>
           <h3 style="margin-bottom:0.2rem;">{p.data.title}</h3>
           <p class="mono muted" style="margin:0 0 0.3rem;">{p.data.status} · {p.data.date.getFullYear()}</p>
